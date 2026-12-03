@@ -1,0 +1,43 @@
+# Gaurav Srivastava
+
+**Product Leader · Agentic AI · Enterprise SaaS · HR Tech** · Hyderabad, India
+
+18+ years building product organisations, then proving it in the numbers. Today I lead a **$100M+ enterprise SaaS portfolio** and a team of 6 product managers at iCIMS, and I build the AI products I ship, hands-on: multi-agent systems, RAG pipelines and voice AI.
+
+[Website](https://gauravsrivastava.in) · [Projects](https://gauravsrivastava.in/projects) · [LinkedIn](https://linkedin.com/in/gaurav-productgrowth)
+
+## Impact, in numbers
+
+| Result | What drove it |
+|---|---|
+| **+67%** hire yield in 3 months | Multi-agent Campaign Agent for recruitment marketing |
+| **52% → 65%** CRM adoption in 2 quarters | One-click "Magic Button" inside the ATS |
+| **−33%** product discovery time | Strategy Copilot: web research + RAG + voice-of-customer, source-cited |
+| **60% → 25%** landing pages stuck in draft | Designer Agent that co-builds pages with recruiters |
+| **₹15 Cr → ₹100 Cr** ARR | Built and led the product team at Safexpress |
+| **+43%** acquisition-to-payment conversion | Product strategy at BrightReturn (FinTech) |
+
+## What I do
+
+- **AI product strategy:** deciding where agents create real value, and where they don't
+- **Portfolio leadership:** roadmap and priorities across Engineering, Data Science, QA, Design and Legal
+- **Hands-on prototyping:** Claude Code, Cursor, OpenAI / Azure OpenAI, with evals and guardrails
+- **Coaching PMs:** product thinking, problem framing, delivery rigour
+
+## Things I've built on my own time
+
+Each starts from a measured problem. Write-ups and the numbers behind them are on [gauravsrivastava.in/projects](https://gauravsrivastava.in/projects).
+
+- **CallToHire:** AI phone-screening recruiter (Twilio + OpenAI Realtime). Checks fit against the JD, asks STAR questions, scores each competency.
+- **OMEN Jobs:** local-first job-search agent (Playwright, SQLite, any LLM) that finds roles and helps you apply.
+- **FundReap:** AI collections agent for small businesses. Decides who to chase, drafts the message, sends the invoice, reconciles payment.
+- **LifeOS:** AI personal planner. Notes become ranked to-dos, a monthly budget and bill reminders.
+- **[Swap Redesign](https://github.com/Srivastav17/swap-redesign):** redesign of Jupiter's swap flow on Solana for Superteam India's Open Design Bounty.
+
+## Stack
+
+`Agentic / multi-agent systems` · `RAG (pgvector)` · `Voice AI` · `LLM evaluation & guardrails` · `Claude · OpenAI · Azure OpenAI` · `Python` · `TypeScript` · `Astro`
+
+## Let's talk
+
+Open to Product Leadership roles in AI-native and enterprise SaaS: Director / Head of Product / VP Product. The best way to reach me is [LinkedIn](https://linkedin.com/in/gaurav-productgrowth).
