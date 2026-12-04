@@ -40,6 +40,10 @@ Each starts from a measured problem. Code for CallToHire, FundReap and LifeOS is
 
 `Agentic / multi-agent systems` · `RAG (pgvector)` · `Voice AI` · `LLM evaluation & guardrails` · `Claude · OpenAI · Azure OpenAI` · `Python` · `TypeScript` · `Astro`
 
+## Currently learning
+
+Pursuing the **Executive Post Graduate Programme in Applied AI and Agentic AI** at **IIIT Bangalore**, alongside building and shipping agentic products.
+
 ## Let's talk
 
 Open to Product Leadership roles in AI-native and enterprise SaaS: Director / Head of Product / VP Product. The best way to reach me is [LinkedIn](https://linkedin.com/in/gaurav-productgrowth).
